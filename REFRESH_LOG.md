@@ -152,3 +152,12 @@
 - Rechecked all 65 prior primary/alternate URLs: 58 usable metadata responses, six Reddit blocks, one explicitly private YouTube video. All remaining YouTube players report OK/embeddable; X official oEmbed available. Existing Reddit indexed evidence retains November 15 date.
 - Checked 59 prior thumbnails: 54 successful, four Reddit blocks, one 404 for the private review. Remaining 58 thumbnails include 54 successful and four existing title fallbacks. Instagram’s November 25 repair still works. Bilibili/Instagram playback and embedding untested; full videos not independently watched.
 - Preserved upload/discovery dates, prior retirement/source-change history, website code, branding, icon and social preview. Structured audit records the availability change and verification limits.
+
+## 2026-11-30 — daily refresh; Instagram preview repaired
+
+- Fetched origin/main; clean main synchronized. Previous successful refresh: November 29. No worthwhile verified additions, alternates or removals; remains 60 entries and four grouped alternates.
+- Repaired the basketball-outplayed Instagram preview: stored November 25 image URL returned 403; a fresh URL from the same official Reel metadata returned 200 image/jpeg. Source video URL and attribution unchanged; image failure is not evidence of video removal. Preserved old and new preview checks.
+- Rechecked all 64 primary/alternate URLs: 58 usable metadata responses and six Reddit blocks. All YouTube players report OK/embeddable; X official oEmbed available. No new confirmed source removals. Existing indexed Reddit evidence retains November 15 date.
+- Checked 58 thumbnails: initially 53 successful and five blocked; after Instagram repair, 54 successful and four existing Reddit title fallbacks. Bilibili/Instagram playback and embedding untested; full videos not independently watched.
+- English/Chinese/Korean discovery across X, YouTube, Reddit and public roundups covered requested film/culture, political/Trump/Downfall, music, sports, tech/finance and internet-classic categories. Most results were older recirculations or factual news. November 30 Reddit Techno Viking lead explicitly displays moderator removal; exact media/original creator unverified. TikTok discovery listing dates the comeback clip November 23, with primary source and duplicate status unresolved. No category padding or allegations adopted as facts.
+- Updated audit/verification dates; preserved upload/discovery dates, all retirement/source-change history, website code, branding, icon and social preview.
