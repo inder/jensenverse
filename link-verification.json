@@ -1,20 +1,15 @@
 {
-  "checked_on": "2026-12-08",
-  "method": "Direct public-page metadata and official X/YouTube oEmbed rechecked December 8; YouTube player status checked. Bilibili public-page metadata/initial video state checked; Instagram Reel metadata and stored preview checked. Six existing Reddit URLs block direct requests; indexed evidence remains dated November 15. Three new previews visually inspected; full playback not independently watched.",
+  "checked_on": "2026-12-09",
+  "method": "Direct public-page metadata and official X/YouTube oEmbed rechecked December 9; YouTube player status checked. Bilibili public-page metadata and initial video state checked. Instagram Reel metadata and stored thumbnail checked. Six existing Reddit URLs block direct requests; their indexed evidence remains dated November 15. Full playback not independently watched; prior visual inspections retain their original dates.",
   "items": [
     {
       "id": "dailyshow-evasive-testimony",
       "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload. Official chapter list places the Jensen section at 7:37.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload. Official chapter list places the Jensen section at 7:37.",
       "source": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
       "alternatives": [],
       "latest_check": {
-        "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
-        "checked_on": "2026-12-08",
-        "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
-        "playback_confirmed": false,
         "oembed": {
           "author_name": "The Daily Show",
           "author_url": "https://www.youtube.com/@TheDailyShow",
@@ -37,12 +32,17 @@
           "starts_at_seconds": 457,
           "evidence": "Official YouTube description chapter list",
           "full_upload_duration_seconds": 1646
-        }
+        },
+        "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
+        "checked_on": "2026-12-09",
+        "http_status": 200,
+        "resolved_url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
+        "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Nrv88V8p9XQ/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -55,15 +55,10 @@
       "id": "seth-meyers-hearing",
       "url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
       "source": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
       "alternatives": [],
       "latest_check": {
-        "url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
-        "checked_on": "2026-12-08",
-        "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
-        "playback_confirmed": false,
         "oembed": {
           "author_name": "Late Night with Seth Meyers",
           "author_url": "https://www.youtube.com/@LateNightSeth",
@@ -81,12 +76,17 @@
           "status": "OK",
           "playableInEmbed": true
         },
-        "published_at": "2026-12-07T18:00:08-08:00"
+        "published_at": "2026-12-07T18:00:08-08:00",
+        "url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
+        "checked_on": "2026-12-09",
+        "http_status": 200,
+        "resolved_url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
+        "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/cOKPvTtW_cM/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -99,15 +99,10 @@
       "id": "vagueposting-boy-band",
       "url": "https://x.com/ybhrdwj/status/2128579157798117832",
       "platform": "X",
-      "verification": "Checked December 8, 2026: creator’s original post and official oEmbed confirm attribution, caption and December 3 timestamp. Preview visually inspected. AI parody characterization supported by creator discussion and discovery coverage. Discovered December 8; not a new December 8 upload. Full playback, duration and embedded playback not independently confirmed.",
+      "verification": "Checked December 9, 2026: creator’s original post and official oEmbed confirm attribution, caption and December 3 timestamp. Preview visually inspected. AI parody characterization supported by creator discussion and discovery coverage. Discovered December 8; not a new December 8 upload. Full playback, duration and embedded playback not independently confirmed.",
       "source": "https://x.com/ybhrdwj/status/2128579157798117832",
       "alternatives": [],
       "latest_check": {
-        "url": "https://x.com/ybhrdwj/status/2128579157798117832",
-        "checked_on": "2026-12-08",
-        "http_status": 200,
-        "resolved_url": "https://x.com/ybhrdwj/status/2128579157798117832",
-        "playback_confirmed": false,
         "oembed": {
           "author_name": "Yash Bhardwaj",
           "author_url": "https://x.com/ybhrdwj",
@@ -120,12 +115,17 @@
           "article:published_time": "2026-12-03T19:56:32.000Z",
           "og:type": "article"
         },
-        "media_type": "Video preview identified by official amplify_video_thumb URL; creator describes music parody."
+        "media_type": "Video preview identified by official amplify_video_thumb URL; creator describes music parody.",
+        "url": "https://x.com/ybhrdwj/status/2128579157798117832",
+        "checked_on": "2026-12-09",
+        "http_status": 200,
+        "resolved_url": "https://x.com/ybhrdwj/status/2128579157798117832",
+        "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2128578952608530432/img/C60b9glCjQ-Tq3X3?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       },
@@ -138,7 +138,7 @@
       "id": "snl-senate-hearing",
       "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
       "source": "https://www.youtube.com/watch?v=D1G7MMopa0Y",
       "alternatives": [],
       "latest_check": {
@@ -161,7 +161,7 @@
         },
         "published_at": "2026-12-05T21:22:54-08:00",
         "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=D1G7MMopa0Y",
         "playback_confirmed": false
@@ -169,7 +169,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/D1G7MMopa0Y/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -182,7 +182,7 @@
       "id": "snl-weekend-update-hearing",
       "url": "https://www.youtube.com/watch?v=CztMjqaMt_k",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload.",
       "source": "https://www.youtube.com/watch?v=CztMjqaMt_k",
       "alternatives": [],
       "latest_check": {
@@ -205,7 +205,7 @@
         },
         "published_at": "2026-12-05T22:17:54-08:00",
         "url": "https://www.youtube.com/watch?v=CztMjqaMt_k",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=CztMjqaMt_k",
         "playback_confirmed": false
@@ -213,7 +213,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/CztMjqaMt_k/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -226,7 +226,7 @@
       "id": "dailyshow-hearing-hr",
       "url": "https://www.youtube.com/watch?v=0hPeVoH_GKU",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload. Official chapter list places the fictional HR sketch at 10:06.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, publication timestamp and video; player metadata reports OK and embeddable. Thumbnail visually inspected; full playback not independently watched. Duration describes the entire upload. Official chapter list places the fictional HR sketch at 10:06.",
       "source": "https://www.youtube.com/watch?v=0hPeVoH_GKU",
       "alternatives": [],
       "latest_check": {
@@ -255,7 +255,7 @@
           "note": "Fictional HR sketch within satirical hearing commentary."
         },
         "url": "https://www.youtube.com/watch?v=0hPeVoH_GKU",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=0hPeVoH_GKU",
         "playback_confirmed": false
@@ -263,7 +263,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/0hPeVoH_GKU/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -276,7 +276,7 @@
       "id": "dailyshow-jensen-jenga",
       "url": "https://www.youtube.com/watch?v=tlDIuljqDvw",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the publisher, upload date and video; player metadata reports OK and embeddable. Publisher chapter list places the Jensen section at 7:06. Duration refers to the full monologue. Thumbnail inspected; full playback not independently watched. Distinct from the November 16 monologue already listed.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the publisher, upload date and video; player metadata reports OK and embeddable. Publisher chapter list places the Jensen section at 7:06. Duration refers to the full monologue. Thumbnail inspected; full playback not independently watched. Distinct from the November 16 monologue already listed.",
       "source": "https://www.youtube.com/watch?v=tlDIuljqDvw",
       "alternatives": [],
       "latest_check": {
@@ -305,7 +305,7 @@
           "duration_note": "videoDetails reports 1345 seconds; microformat rounds to 1346."
         },
         "url": "https://www.youtube.com/watch?v=tlDIuljqDvw",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=tlDIuljqDvw",
         "playback_confirmed": false
@@ -313,7 +313,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/tlDIuljqDvw/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -326,7 +326,7 @@
       "id": "married-to-nvidia-song",
       "url": "https://www.youtube.com/watch?v=X5LMvqalYsE",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official creator description identifies the third installment, credits rewritten lyrics/video/thumbnail to IT’s AI and labels all voices and scenes AI fiction. The inspected thumbnail depicts a graphics-card bride. Official player metadata reports OK and embeddable; 194 seconds. Published November 25 Pacific time; discovered November 27. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official creator description identifies the third installment, credits rewritten lyrics/video/thumbnail to IT’s AI and labels all voices and scenes AI fiction. The inspected thumbnail depicts a graphics-card bride. Official player metadata reports OK and embeddable; 194 seconds. Published November 25 Pacific time; discovered November 27. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=X5LMvqalYsE",
       "alternatives": [],
       "latest_check": {
@@ -352,7 +352,7 @@
         "duration_seconds": 194,
         "creator_description_summary": "IT’s AI imagines Jensen marrying the company in the third installment of its Korean music-parody series. Rewritten lyrics and AI-generated voices and scenes make this a fictional musical wedding, distinct from the earlier welcome-back trot song.",
         "url": "https://www.youtube.com/watch?v=X5LMvqalYsE",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=X5LMvqalYsE",
         "playback_confirmed": false
@@ -360,7 +360,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/X5LMvqalYsE/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -369,7 +369,7 @@
       "id": "poundstone-red-bra",
       "url": "https://www.youtube.com/watch?v=Zeydrm6BTJE",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official Paula Poundstone title and description identify the red-bra image as the subject of this separate Hey Donald Trump installment. Thumbnail inspected. Official player metadata reports OK and embeddable; 176 seconds. Published November 25 Pacific time; discovered November 27. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official Paula Poundstone title and description identify the red-bra image as the subject of this separate Hey Donald Trump installment. Thumbnail inspected. Official player metadata reports OK and embeddable; 176 seconds. Published November 25 Pacific time; discovered November 27. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=Zeydrm6BTJE",
       "alternatives": [],
       "latest_check": {
@@ -395,7 +395,7 @@
         "duration_seconds": 176,
         "creator_description_summary": "Paula Poundstone turns to the doctored raised-fist image of Jensen in a separate Hey Donald Trump routine. Performed political comedy about a meme, distinct from her earlier job-back installment; the image is not real event footage.",
         "url": "https://www.youtube.com/watch?v=Zeydrm6BTJE",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=Zeydrm6BTJE",
         "playback_confirmed": false
@@ -403,7 +403,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Zeydrm6BTJE/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -412,7 +412,7 @@
       "id": "samtime-ceo-again",
       "url": "https://www.youtube.com/watch?v=GE174RoVOPo",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official creator page and oEmbed identify SAMTIME and November 25 publication, after the November 25 refresh. The description explicitly identifies the parody channel; 244-second player metadata reports OK and embeddable. Thumbnail inspected; full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official creator page and oEmbed identify SAMTIME and November 25 publication, after the November 25 refresh. The description explicitly identifies the parody channel; 244-second player metadata reports OK and embeddable. Thumbnail inspected; full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=GE174RoVOPo",
       "alternatives": [],
       "latest_check": {
@@ -437,7 +437,7 @@
         "thumbnail_visually_inspected_on": "2026-11-26",
         "duration_seconds": 244,
         "url": "https://www.youtube.com/watch?v=GE174RoVOPo",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=GE174RoVOPo",
         "playback_confirmed": false
@@ -445,7 +445,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/GE174RoVOPo/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -454,7 +454,7 @@
       "id": "chewkz-office-entrance",
       "url": "https://www.youtube.com/watch?v=DM_GEBMhNOM",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official creator page and oEmbed identify Chewkz and November 24 publication. Inspected thumbnail shows the performed entrance with the video title; 61-second player metadata reports OK and embeddable. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official creator page and oEmbed identify Chewkz and November 24 publication. Inspected thumbnail shows the performed entrance with the video title; 61-second player metadata reports OK and embeddable. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=DM_GEBMhNOM",
       "alternatives": [],
       "latest_check": {
@@ -479,15 +479,15 @@
         "thumbnail_visually_inspected_on": "2026-11-26",
         "duration_seconds": 61,
         "url": "https://www.youtube.com/watch?v=DM_GEBMhNOM",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=DM_GEBMhNOM",
+        "resolved_url": "https://www.youtube.com/shorts/DM_GEBMhNOM",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/DM_GEBMhNOM/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -496,7 +496,7 @@
       "id": "poundstone-job-back",
       "url": "https://www.youtube.com/watch?v=5H38OeVKuG4",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official Paula Poundstone page, title and description identify the Hey Donald Trump installment about Jensen. November 24 upload; 194-second player metadata reports OK and embeddable. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official Paula Poundstone page, title and description identify the Hey Donald Trump installment about Jensen. November 24 upload; 194-second player metadata reports OK and embeddable. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=5H38OeVKuG4",
       "alternatives": [],
       "latest_check": {
@@ -521,7 +521,7 @@
         "thumbnail_visually_inspected_on": "2026-11-26",
         "duration_seconds": 194,
         "url": "https://www.youtube.com/watch?v=5H38OeVKuG4",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=5H38OeVKuG4",
         "playback_confirmed": false
@@ -529,7 +529,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/5H38OeVKuG4/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -538,7 +538,7 @@
       "id": "mandelduck-south-park-board",
       "url": "https://x.com/MandelDuck/status/2124896500408889586",
       "platform": "X",
-      "verification": "Checked December 8, 2026: Christian Moss’s original X post explicitly labels this an AI parody, not real South Park. Page and official oEmbed identify the November 23 post; matching media object confirms an 87-second video. Inspected thumbnail carries the Mandelduck Studios AI-parody watermark. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Christian Moss’s original X post explicitly labels this an AI parody, not real South Park. Page and official oEmbed identify the November 23 post; matching media object confirms an 87-second video. Inspected thumbnail carries the Mandelduck Studios AI-parody watermark. Discovered November 26; published before the November 25 refresh. Thumbnail inspected; full playback not independently watched.",
       "source": "https://x.com/MandelDuck/status/2124896500408889586",
       "alternatives": [],
       "latest_check": {
@@ -565,7 +565,7 @@
           "playback_confirmed": false
         },
         "url": "https://x.com/MandelDuck/status/2124896500408889586",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/MandelDuck/status/2124896500408889586",
         "playback_confirmed": false
@@ -573,7 +573,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124896377519865856/img/3O9FE4rgn-mvSIiM?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -582,7 +582,7 @@
       "id": "kohler-boardroom-vote",
       "url": "https://www.youtube.com/watch?v=w-Tdstj42p4",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official creator upload and oEmbed identify Chris Kohler and the title Full stop. Its 34-second player metadata reports OK and embeddable. Sketch premise corroborated by Trari; thumbnail inspected. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official creator upload and oEmbed identify Chris Kohler and the title Full stop. Its 34-second player metadata reports OK and embeddable. Sketch premise corroborated by Trari; thumbnail inspected. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
       "source": "https://trari.com/en/story/chriskohlernews-48088/",
       "alternatives": [],
       "latest_check": {
@@ -607,7 +607,7 @@
         "thumbnail_visually_inspected_on": "2026-11-25",
         "duration_seconds": 34,
         "url": "https://www.youtube.com/watch?v=w-Tdstj42p4",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=w-Tdstj42p4",
         "playback_confirmed": false
@@ -615,7 +615,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/w-Tdstj42p4/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -624,7 +624,7 @@
       "id": "return-to-nvidia-trot",
       "url": "https://www.youtube.com/watch?v=YIh1xTTF1jg",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official description credits IT’s AI for rewritten lyrics, video and thumbnail and explicitly identifies the AI satire and source song. Player metadata reports OK and embeddable, with a 178-second duration. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official description credits IT’s AI for rewritten lyrics, video and thumbnail and explicitly identifies the AI satire and source song. Player metadata reports OK and embeddable, with a 178-second duration. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=YIh1xTTF1jg",
       "alternatives": [],
       "latest_check": {
@@ -650,7 +650,7 @@
         "duration_seconds": 178,
         "creator_description_summary": "Creator credits IT’s AI for rewritten lyrics, video and thumbnail; identifies a parody of Cho Yong-pil’s Come Back to Busan Port; states that voices, characters and scenes are AI-generated rather than real appearances or speech.",
         "url": "https://www.youtube.com/watch?v=YIh1xTTF1jg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=YIh1xTTF1jg",
         "playback_confirmed": false
@@ -658,7 +658,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/YIh1xTTF1jg/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -667,7 +667,7 @@
       "id": "baazigar-jensen",
       "url": "https://x.com/TheDeshBhakt/status/2124893264151302633",
       "platform": "X",
-      "verification": "Checked December 8, 2026: X page and official oEmbed identify The DeshBhakt and its Baazigar caption. Matching media object identifies a 7.294-second video; face-swap thumbnail and uploader watermark inspected. Uploader credit does not establish original authorship. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: X page and official oEmbed identify The DeshBhakt and its Baazigar caption. Matching media object identifies a 7.294-second video; face-swap thumbnail and uploader watermark inspected. Uploader credit does not establish original authorship. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
       "source": "https://x.com/TheDeshBhakt/status/2124893264151302633",
       "alternatives": [],
       "latest_check": {
@@ -694,7 +694,7 @@
           "playback_confirmed": false
         },
         "url": "https://x.com/TheDeshBhakt/status/2124893264151302633",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/TheDeshBhakt/status/2124893264151302633",
         "playback_confirmed": false
@@ -702,7 +702,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124892599974760448/img/D3rX1fpEccB8W-yX?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -711,7 +711,7 @@
       "id": "george-costanza-comeback",
       "url": "https://x.com/sadmonsters/status/2124948463968272762",
       "platform": "X",
-      "verification": "Checked December 8, 2026: X page and official oEmbed identify Frank Lesser and the George Costanza caption. Matching media object identifies a 17.375-second video; face-swap thumbnail inspected. Uploader credited; original editor unconfirmed. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: X page and official oEmbed identify Frank Lesser and the George Costanza caption. Matching media object identifies a 17.375-second video; face-swap thumbnail inspected. Uploader credited; original editor unconfirmed. Discovered November 25; published before the November 24 refresh. Full playback not independently watched.",
       "source": "https://x.com/sadmonsters/status/2124948463968272762",
       "alternatives": [],
       "latest_check": {
@@ -738,7 +738,7 @@
           "playback_confirmed": false
         },
         "url": "https://x.com/sadmonsters/status/2124948463968272762",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/sadmonsters/status/2124948463968272762",
         "playback_confirmed": false
@@ -746,7 +746,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124948302462373889/img/NdRdQasroGgHqBUy?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -755,20 +755,20 @@
       "id": "jensen-world-tour",
       "url": "https://www.bilibili.com/video/BV1VRHr6AEZ6/",
       "platform": "Bilibili",
-      "verification": "Checked December 8, 2026: original Bilibili page and video metadata identify 王与也行, October 4 publication, AI MV title and 86-second duration. Creator name on greg’s inspected thumbnail matches; its 85.635-second repost is grouped as an alternate. Older archive discovery, not a new November upload. Bilibili player URL is advertised in metadata; playback and embedding not tested.",
+      "verification": "Checked December 9, 2026: original Bilibili page and video metadata identify 王与也行, October 4 publication, AI MV title and 86-second duration. Creator name on greg’s inspected thumbnail matches; its 85.635-second repost is grouped as an alternate. Older archive discovery, not a new November upload. Bilibili player URL is advertised in metadata; playback and embedding not tested.",
       "source": "https://www.bilibili.com/video/BV1VRHr6AEZ6/",
       "alternatives": [
         {
           "url": "https://x.com/greg16676935420/status/2124888791412527386",
           "platform": "X",
           "creator": "greg · repost",
-          "verification": "Checked December 8, 2026: X page and oEmbed identify a November 23 repost; video metadata gives 85.635 seconds. Inspected thumbnail carries the original 王与也行 / Bilibili watermark. Full playback not watched."
+          "verification": "Checked December 9, 2026: X page and oEmbed identify a November 23 repost; video metadata gives 85.635 seconds. Inspected thumbnail carries the original 王与也行 / Bilibili watermark. Full playback not watched."
         }
       ],
       "latest_check": {
         "page_metadata": {
           "og:title": "⚡️黄仁勋 世界巡演⚡️【AI MV大赛】_哔哩哔哩_bilibili",
-          "og:description": "⚡️黄仁勋 世界巡演⚡️【AI MV大赛】, 视频播放量 7452565、弹幕量 6157、点赞数 263058、投硬币枚数 74573、收藏人数 74634、转发人数 68023, 视频作者 王与也行, 作者简介 私信并不常看，还请见谅。 |   updream签约创作者，相关视频：⚡️老詹 退役巡演⚡️【AI MV大赛】，⚡️泽连斯基 世界巡演⚡️【AI MV大赛】，迈克尔·范德彪 世界巡演【AI MV大赛】，⚡️如来 三界巡演⚡️【AI MV大赛】，⚡迈克尔·維斯塔潘 世界巡演⚡，老黄回归の小曲，《晚安大小姐》⚡️黄仁勋X马斯克版⚡️【AI MV大赛】，【4K60FPS】迈克尔·杰克逊《Jam》史上经典演唱会开场！人生必看的现场，⚡霍金 世界巡回演唱会⚡，⚡英伟达好处有啥，谁说对了就给他⚡",
+          "og:description": "⚡️黄仁勋 世界巡演⚡️【AI MV大赛】, 视频播放量 7458938、弹幕量 6159、点赞数 263158、投硬币枚数 74611、收藏人数 74677、转发人数 68050, 视频作者 王与也行, 作者简介 私信并不常看，还请见谅。 |   updream签约创作者，相关视频：⚡️如来演唱《金刚FUNK》⚡️【AI MV大赛】，蓝色大肥鱼和Claude的Trouble Maker【AI MV 大赛】，⚡Faker 世界赛巡演⚡【AI MV大赛】，⚡帝皇 宇宙巡演⚡ 【AI全民制作人】，⚡EXO《咆哮》中美AI全明星版⚡ 【AI MV大赛】，⚡️巴兰尼科娃 安东星巡演⚡️，黄仁勋跳舞海外爆红，马斯克只说对了一半，余承东 世界巡演，⚡️罗斯福 胜利巡演⚡️，⚡️ 久留美 全球可飞 ⚡️",
           "og:url": "https://www.bilibili.com/video/BV1VRHr6AEZ6/",
           "og:type": "video.other"
         },
@@ -788,7 +788,7 @@
         "advertised_player_url": "https://player.bilibili.com/player.html?bvid=BV1VRHr6AEZ6",
         "embedding_tested": false,
         "url": "https://www.bilibili.com/video/BV1VRHr6AEZ6/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.bilibili.com/video/BV1VRHr6AEZ6/",
         "playback_confirmed": false
@@ -814,7 +814,7 @@
           },
           "thumbnail_watermark": "王与也行 / Bilibili; visually inspected",
           "url": "https://x.com/greg16676935420/status/2124888791412527386",
-          "checked_on": "2026-12-08",
+          "checked_on": "2026-12-09",
           "http_status": 200,
           "resolved_url": "https://x.com/greg16676935420/status/2124888791412527386",
           "playback_confirmed": false
@@ -822,7 +822,7 @@
       ],
       "thumbnail_check": {
         "url": "https://i2.hdslb.com/bfs/archive/e3cf3db69e88409839a7d5a7d44d8c86e872fbbe.jpg@1200w_630h",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -831,7 +831,7 @@
       "id": "courtside-hand-signs",
       "url": "https://www.youtube.com/watch?v=0JKgVAOS-Os",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: Official YouTube description identifies the two-person pregame recreation and explicitly labels it AI parody. Player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official YouTube description identifies the two-person pregame recreation and explicitly labels it AI parody. Player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=0JKgVAOS-Os",
       "alternatives": [],
       "latest_check": {
@@ -854,15 +854,15 @@
         },
         "published_at": "2026-11-23T08:27:07-08:00",
         "url": "https://www.youtube.com/watch?v=0JKgVAOS-Os",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=0JKgVAOS-Os",
+        "resolved_url": "https://www.youtube.com/shorts/0JKgVAOS-Os",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/0JKgVAOS-Os/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -871,7 +871,7 @@
       "id": "championship-trophy",
       "url": "https://x.com/C_3C_3/status/2124875896477921569",
       "platform": "X",
-      "verification": "Checked December 8, 2026: Official X page and oEmbed identify the uploader and November 23 post; video metadata and thumbnail inspected. The visual is an edited joke, not real Jensen footage. Original editor unconfirmed; uploader credited. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official X page and oEmbed identify the uploader and November 23 post; video metadata and thumbnail inspected. The visual is an edited joke, not real Jensen footage. Original editor unconfirmed; uploader credited. Full playback not independently watched.",
       "source": "https://indianexpress.com/article/trending/trending-globally/jensen-huang-nvidia-return-comeback-memes-trump-ai-image-10975916/",
       "alternatives": [],
       "latest_check": {
@@ -894,7 +894,7 @@
         },
         "thumbnail_visually_inspected": true,
         "url": "https://x.com/C_3C_3/status/2124875896477921569",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/C_3C_3/status/2124875896477921569",
         "playback_confirmed": false
@@ -902,7 +902,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124862841580560384/img/J9DcnVV8vD-tqgp-?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -911,7 +911,7 @@
       "id": "boat-aura-farming",
       "url": "https://x.com/TheWildRoster/status/2124918211921764641",
       "platform": "X",
-      "verification": "Checked December 8, 2026: Official X page and oEmbed identify the uploader and November 23 post; video metadata and thumbnail inspected. The visual is an edited joke, not real Jensen footage. Original editor unconfirmed; uploader credited. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: Official X page and oEmbed identify the uploader and November 23 post; video metadata and thumbnail inspected. The visual is an edited joke, not real Jensen footage. Original editor unconfirmed; uploader credited. Full playback not independently watched.",
       "source": "https://indianexpress.com/article/trending/trending-globally/jensen-huang-nvidia-return-comeback-memes-trump-ai-image-10975916/",
       "alternatives": [],
       "latest_check": {
@@ -934,7 +934,7 @@
         },
         "thumbnail_visually_inspected": true,
         "url": "https://x.com/TheWildRoster/status/2124918211921764641",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/TheWildRoster/status/2124918211921764641",
         "playback_confirmed": false
@@ -942,7 +942,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124842944549044224/img/U4HWFHdvN8_eNSIT?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -951,7 +951,7 @@
       "id": "wrestling-ring-comeback",
       "url": "https://x.com/liquidtrading/status/2124868350094532869",
       "platform": "X",
-      "verification": "Checked December 8, 2026: official X page and oEmbed identify Liquid and a November 23 post. Official media metadata identifies a 9.055-second video; thumbnail returned 200. Moneycontrol describes the linked clip as an AI wrestling-ring comeback. Original edit authorship unconfirmed; uploader credited. Full playback and embedded playback not independently watched.",
+      "verification": "Checked December 9, 2026: official X page and oEmbed identify Liquid and a November 23 post. Official media metadata identifies a 9.055-second video; thumbnail returned 200. Moneycontrol describes the linked clip as an AI wrestling-ring comeback. Original edit authorship unconfirmed; uploader credited. Full playback and embedded playback not independently watched.",
       "source": "https://www.moneycontrol.com/news/trends/jensen-huang-returns-to-nvidia-as-ceo-netizens-imagine-dramatic-comeback-in-viral-ai-videos-14087481.html",
       "alternatives": [],
       "latest_check": {
@@ -979,7 +979,7 @@
           "description": "Roundup identifies the exact linked clip as an AI wrestling-ring comeback; live-footage caption is satirical."
         },
         "url": "https://x.com/liquidtrading/status/2124868350094532869",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/liquidtrading/status/2124868350094532869",
         "playback_confirmed": false
@@ -987,7 +987,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2124868327986085888/img/aR0GohcTJ_NcxaaR?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -996,7 +996,7 @@
       "id": "recording-booth-career",
       "url": "https://www.youtube.com/watch?v=BiOUUdx6g20",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify CreatorSet Media, November 22 publication and a 27-second video. Description identifies the recording-booth template and labels this AI parody. The @ianvirta source-template credit is supplied by the uploader and was not independently verified. Player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify CreatorSet Media, November 22 publication and a 27-second video. Description identifies the recording-booth template and labels this AI parody. The @ianvirta source-template credit is supplied by the uploader and was not independently verified. Player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=BiOUUdx6g20",
       "alternatives": [],
       "latest_check": {
@@ -1023,15 +1023,15 @@
           "independently_verified": false
         },
         "url": "https://www.youtube.com/watch?v=BiOUUdx6g20",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=BiOUUdx6g20",
+        "resolved_url": "https://www.youtube.com/shorts/BiOUUdx6g20",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/BiOUUdx6g20/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1040,7 +1040,7 @@
       "id": "couples-therapy-laughter",
       "url": "https://www.youtube.com/watch?v=J7jgxbnA79A",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the uploader and November 21 publication. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader identifies the laughing-therapist template and explicitly labels it AI parody. Divorce figures belong to the fictional storyline.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the uploader and November 21 publication. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader identifies the laughing-therapist template and explicitly labels it AI parody. Divorce figures belong to the fictional storyline.",
       "source": "https://www.youtube.com/watch?v=J7jgxbnA79A",
       "alternatives": [],
       "latest_check": {
@@ -1064,15 +1064,15 @@
         "published_at": "2026-11-21T10:30:55-08:00",
         "format_evidence": "Uploader description identifies the laughing-therapist template and labels this AI parody, not real footage. No settlement amount is verified.",
         "url": "https://www.youtube.com/watch?v=J7jgxbnA79A",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=J7jgxbnA79A",
+        "resolved_url": "https://www.youtube.com/shorts/J7jgxbnA79A",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/J7jgxbnA79A/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1081,7 +1081,7 @@
       "id": "kym-meme-wave-explained",
       "url": "https://www.youtube.com/watch?v=tJIbaJbmVuE",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the uploader and November 21 publication. Player metadata reports OK and embeddable. Full playback not independently watched. The official description and chapters identify a meme explainer; the AI-memes section begins at 3:40. Duration refers to the full 10:49 upload.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the uploader and November 21 publication. Player metadata reports OK and embeddable. Full playback not independently watched. The official description and chapters identify a meme explainer; the AI-memes section begins at 3:40. Duration refers to the full 10:49 upload.",
       "source": "https://www.youtube.com/watch?v=tJIbaJbmVuE",
       "alternatives": [],
       "latest_check": {
@@ -1110,7 +1110,7 @@
         },
         "format_evidence": "Publisher description and chapter list identify an explainer/review rather than a standalone parody.",
         "url": "https://www.youtube.com/watch?v=tJIbaJbmVuE",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=tJIbaJbmVuE",
         "playback_confirmed": false
@@ -1118,7 +1118,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/tJIbaJbmVuE/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1127,7 +1127,7 @@
       "id": "future-low-life",
       "url": "https://www.youtube.com/watch?v=Boc7svZRphg",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify CreatorSet Media and a November 19 upload. The uploader names Low Life by Future featuring The Weeknd and explicitly labels the clip an AI parody. Player metadata reports OK and embeddable. Duration is 10 seconds in videoDetails, rounded to 11 in microformat. Full playback not independently watched. Discovered November 20; not a claim of publication after the previous refresh.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify CreatorSet Media and a November 19 upload. The uploader names Low Life by Future featuring The Weeknd and explicitly labels the clip an AI parody. Player metadata reports OK and embeddable. Duration is 10 seconds in videoDetails, rounded to 11 in microformat. Full playback not independently watched. Discovered November 20; not a claim of publication after the previous refresh.",
       "source": "https://www.youtube.com/watch?v=Boc7svZRphg",
       "alternatives": [],
       "latest_check": {
@@ -1155,15 +1155,15 @@
         },
         "format_evidence": "Uploader description identifies a Low Life lip-sync and labels it AI parody, not real footage.",
         "url": "https://www.youtube.com/watch?v=Boc7svZRphg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=Boc7svZRphg",
+        "resolved_url": "https://www.youtube.com/shorts/Boc7svZRphg",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Boc7svZRphg/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1172,7 +1172,7 @@
       "id": "car-message-to-haters",
       "url": "https://www.youtube.com/watch?v=WgYCAmeDc24",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify CreatorSet Media, a November 19 upload and a 25-second video. The uploader labels it an AI parody and supplies the source-meme credits; those original template accounts were not independently verified. Player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify CreatorSet Media, a November 19 upload and a 25-second video. The uploader labels it an AI parody and supplies the source-meme credits; those original template accounts were not independently verified. Player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=WgYCAmeDc24",
       "alternatives": [],
       "latest_check": {
@@ -1202,15 +1202,15 @@
           "independently_verified": false
         },
         "url": "https://www.youtube.com/watch?v=WgYCAmeDc24",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=WgYCAmeDc24",
+        "resolved_url": "https://www.youtube.com/shorts/WgYCAmeDc24",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/WgYCAmeDc24/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1219,7 +1219,7 @@
       "id": "lebron-pregame-intro",
       "url": "https://www.youtube.com/watch?v=9jRMmFYeJ6k",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader explicitly identifies the sports reference and labels the clip an AI parody.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader explicitly identifies the sports reference and labels the clip an AI parody.",
       "source": "https://www.youtube.com/watch?v=9jRMmFYeJ6k",
       "alternatives": [],
       "latest_check": {
@@ -1242,7 +1242,7 @@
         },
         "published_at": "2026-11-17T09:50:50-08:00",
         "url": "https://www.youtube.com/watch?v=9jRMmFYeJ6k",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=9jRMmFYeJ6k",
         "playback_confirmed": false
@@ -1250,7 +1250,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/9jRMmFYeJ6k/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1259,7 +1259,7 @@
       "id": "mourinho-no-pressure",
       "url": "https://www.youtube.com/watch?v=ir_2PxFiOAU",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader explicitly identifies the sports reference and labels the clip an AI parody.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. The uploader explicitly identifies the sports reference and labels the clip an AI parody.",
       "source": "https://www.youtube.com/watch?v=ir_2PxFiOAU",
       "alternatives": [],
       "latest_check": {
@@ -1282,15 +1282,15 @@
         },
         "published_at": "2026-11-17T04:50:18-08:00",
         "url": "https://www.youtube.com/watch?v=ir_2PxFiOAU",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=ir_2PxFiOAU",
+        "resolved_url": "https://www.youtube.com/shorts/ir_2PxFiOAU",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/ir_2PxFiOAU/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1299,7 +1299,7 @@
       "id": "skyebrows-nvidia-music",
       "url": "https://www.youtube.com/watch?v=Qik_AY9jv2s",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. Music-video and AI classification also supported by the linked Know Your Meme entry; discovered November 18, uploaded November 15.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify uploader, date, duration and thumbnail. Player metadata reports OK and embeddable. Full playback not independently watched. Music-video and AI classification also supported by the linked Know Your Meme entry; discovered November 18, uploaded November 15.",
       "source": "https://knowyourmeme.com/videos/441252-nvidia-ceo-jensen-huang-chinese-spy-cheating-controversy",
       "alternatives": [],
       "latest_check": {
@@ -1322,7 +1322,7 @@
         },
         "published_at": "2026-11-15T11:24:22-08:00",
         "url": "https://www.youtube.com/watch?v=Qik_AY9jv2s",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=Qik_AY9jv2s",
         "playback_confirmed": false
@@ -1330,7 +1330,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Qik_AY9jv2s/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1339,7 +1339,7 @@
       "id": "football-missed-header",
       "url": "https://www.youtube.com/watch?v=I8oX7HAuFCY",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the uploader, post date and video. Player metadata reports OK and embeddable. Full playback not independently watched. This accessible upload is distinct from the two removed URLs excluded on November 16; it is counted once.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the uploader, post date and video. Player metadata reports OK and embeddable. Full playback not independently watched. This accessible upload is distinct from the two removed URLs excluded on November 16; it is counted once.",
       "source": "https://www.youtube.com/watch?v=I8oX7HAuFCY",
       "alternatives": [],
       "latest_check": {
@@ -1362,7 +1362,7 @@
         },
         "published_at": "2026-11-16T03:44:45-08:00",
         "url": "https://www.youtube.com/watch?v=I8oX7HAuFCY",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=I8oX7HAuFCY",
         "playback_confirmed": false
@@ -1370,7 +1370,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/I8oX7HAuFCY/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1379,7 +1379,7 @@
       "id": "jon-stewart-comeback",
       "url": "https://www.youtube.com/watch?v=now0emhNT4A",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the uploader, post date and video. Player metadata reports OK and embeddable. Full playback not independently watched. The publisher’s chapter list places the Jensen segment at 11:32; duration refers to the full monologue.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the uploader, post date and video. Player metadata reports OK and embeddable. Full playback not independently watched. The publisher’s chapter list places the Jensen segment at 11:32; duration refers to the full monologue.",
       "source": "https://www.youtube.com/watch?v=now0emhNT4A",
       "alternatives": [],
       "latest_check": {
@@ -1407,7 +1407,7 @@
           "full_upload_duration_seconds": 1287
         },
         "url": "https://www.youtube.com/watch?v=now0emhNT4A",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=now0emhNT4A",
         "playback_confirmed": false
@@ -1415,7 +1415,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/now0emhNT4A/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1424,7 +1424,7 @@
       "id": "blade-runner-you-look-lonely",
       "url": "https://www.youtube.com/watch?v=WgVPZyFO4OY",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify CreatorSet Media and a 14-second upload. The uploader identifies the Blade Runner 2049 reference and labels the clip an AI parody. Player metadata reports OK and embeddable; full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify CreatorSet Media and a 14-second upload. The uploader identifies the Blade Runner 2049 reference and labels the clip an AI parody. Player metadata reports OK and embeddable; full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=WgVPZyFO4OY",
       "alternatives": [],
       "latest_check": {
@@ -1447,15 +1447,15 @@
         },
         "published_at": "2026-11-15T09:31:14-08:00",
         "url": "https://www.youtube.com/watch?v=WgVPZyFO4OY",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/watch?v=WgVPZyFO4OY",
+        "resolved_url": "https://www.youtube.com/shorts/WgVPZyFO4OY",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/WgVPZyFO4OY/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1464,14 +1464,14 @@
       "id": "snl-cia-meeting",
       "url": "https://www.youtube.com/watch?v=R_8UPhJNrZ4",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-bowen-yang-return-jensen-huang-nvidia-john-mulaney/",
       "alternatives": [
         {
           "url": "https://x.com/nbcsnl/status/2121827093017415989",
           "platform": "X",
           "creator": "Saturday Night Live (@nbcsnl)",
-          "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required. Official SNL post for the same sketch; not a separate entry."
+          "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required. Official SNL post for the same sketch; not a separate entry."
         }
       ],
       "latest_check": {
@@ -1494,7 +1494,7 @@
         },
         "published_at": "2026-11-14T21:15:45-08:00",
         "url": "https://www.youtube.com/watch?v=R_8UPhJNrZ4",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=R_8UPhJNrZ4",
         "playback_confirmed": false
@@ -1514,7 +1514,7 @@
             "og:type": "article"
           },
           "url": "https://x.com/nbcsnl/status/2121827093017415989",
-          "checked_on": "2026-12-08",
+          "checked_on": "2026-12-09",
           "http_status": 200,
           "resolved_url": "https://x.com/nbcsnl/status/2121827093017415989",
           "playback_confirmed": false
@@ -1522,7 +1522,7 @@
       ],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/R_8UPhJNrZ4/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1531,7 +1531,7 @@
       "id": "midcareer-job-interview",
       "url": "https://x.com/holdonyourrope/status/2121067304876490914",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://life.tw/article/黃仁勳離職後-中年轉職真的難-網友ai惡搞求職影片-3218497",
       "alternatives": [],
       "latest_check": {
@@ -1553,7 +1553,7 @@
           "evidence": "Public X page serialized media metadata; video_info and duration_millis present."
         },
         "url": "https://x.com/holdonyourrope/status/2121067304876490914",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/holdonyourrope/status/2121067304876490914",
         "playback_confirmed": false
@@ -1561,7 +1561,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2121067222982660096/img/DuQ-h-1Ew-ZhO9Co?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1570,7 +1570,7 @@
       "id": "basketball-outplayed",
       "url": "https://www.instagram.com/reel/DfovH9exmGS/",
       "platform": "Instagram",
-      "verification": "Checked December 8, 2026: public Reel metadata identifies Sidereal Studio (@sidereal.studio), November 12 upload and preview image. PCWorld identifies the basketball parody. Original authorship not independently established; playback and embedding not tested. Instagram sign-in may be required. The November 30 stored thumbnail returned 403; a fresh image URL from the same Reel metadata returned 200 on December 6.",
+      "verification": "Checked December 9, 2026: public Reel metadata identifies Sidereal Studio (@sidereal.studio), November 12 upload and preview image. PCWorld identifies the basketball parody. Original authorship not independently established; playback and embedding not tested. Instagram sign-in may be required. The November 30 stored thumbnail returned 403; a fresh image URL from the same Reel metadata returned 200 on December 6.",
       "source": "https://www.pcworld.com/article/3285968/the-jensen-huang-memes-is-this-ai-grievance-or-ai-embrace.html",
       "alternatives": [],
       "latest_check": {
@@ -1586,7 +1586,7 @@
           "date_evidence": "Public og:description gives November 12, 2026."
         },
         "url": "https://www.instagram.com/reel/DfovH9exmGS/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.instagram.com/reel/DfovH9exmGS/",
         "playback_confirmed": false
@@ -1594,7 +1594,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/900856222_17940592872164098_1079519787816698817_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=XBIxxRK9DdoQ7kNvwHqO-un&_nc_oc=Adoq68nAe2Gaq6jxCWU_EYyOjbQOvxNIGZjFY_DtdrNJoUcOMM-u-IgeuIECYK8NH2Y&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ybGJP6GsAyesHnK6y4QxUg&_nc_ss=7970f&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVLKahf_qdY8bPgwZN6KAk7VmhV31PZofW0WIwV6lOlag&oe=6B1BC714",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       },
@@ -1641,7 +1641,7 @@
       "id": "wazzzzzup-jensen",
       "url": "https://x.com/TheUnitedSpot__/status/2121260807367557139",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://theloftusparty.com/2026/11/14/the-week-in-memes-big-tech-big-dreck/",
       "alternatives": [],
       "latest_check": {
@@ -1663,7 +1663,7 @@
           "evidence": "Public X page serialized media metadata; video_info and duration_millis present."
         },
         "url": "https://x.com/TheUnitedSpot__/status/2121260807367557139",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/TheUnitedSpot__/status/2121260807367557139",
         "playback_confirmed": false
@@ -1671,7 +1671,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/media/HXA7WtCbEAAeuXh?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1680,7 +1680,7 @@
       "id": "500-days",
       "url": "https://www.youtube.com/watch?v=Q0ng2xIhoJE",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: promoted the existing Black Eyes YouTube alternate after the former X source explicitly reported a suspended account and oEmbed returned 403. YouTube identifies a November 9 upload and 25-second video; player metadata reports OK and embeddable. Suspension is not proof the X post was deleted. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: promoted the existing Black Eyes YouTube alternate after the former X source explicitly reported a suspended account and oEmbed returned 403. YouTube identifies a November 9 upload and 25-second video; player metadata reports OK and embeddable. Suspension is not proof the X post was deleted. Full playback not independently watched.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -1703,7 +1703,7 @@
         },
         "published_at": "2026-11-09T07:25:57-08:00",
         "url": "https://www.youtube.com/watch?v=Q0ng2xIhoJE",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=Q0ng2xIhoJE",
         "playback_confirmed": false
@@ -1711,7 +1711,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Q0ng2xIhoJE/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1720,7 +1720,7 @@
       "id": "downfall-jensen",
       "url": "https://x.com/AIandDesign/status/2119634875859018155",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://teapawt.org/vinsonleow",
       "alternatives": [],
       "latest_check": {
@@ -1737,7 +1737,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/AIandDesign/status/2119634875859018155",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/AIandDesign/status/2119634875859018155",
         "playback_confirmed": false
@@ -1745,7 +1745,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119634608354668544/img/UR3EAC45ameqntZB?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1754,7 +1754,7 @@
       "id": "yt-9vhL0rX0m5A",
       "url": "https://www.youtube.com/shorts/9vhL0rX0m5A",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://classic-blog.udn.com/charlesyuen/192806309",
       "alternatives": [],
       "latest_check": {
@@ -1777,7 +1777,7 @@
         },
         "published_at": "2026-11-10T01:06:43-08:00",
         "url": "https://www.youtube.com/shorts/9vhL0rX0m5A",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/shorts/9vhL0rX0m5A",
         "playback_confirmed": false
@@ -1785,7 +1785,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/9vhL0rX0m5A/hq2.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1794,7 +1794,7 @@
       "id": "x-2120007306545152297",
       "url": "https://x.com/RockstarAmit/status/2120007306545152297",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.moneycontrol.com/news/trends/hum-chip-de-chuke-sanam-bollywood-memes-take-over-x-amid-jensen-huang-s-alleged-affair-14077118.html",
       "alternatives": [],
       "latest_check": {
@@ -1811,7 +1811,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/RockstarAmit/status/2120007306545152297",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/RockstarAmit/status/2120007306545152297",
         "playback_confirmed": false
@@ -1819,7 +1819,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120007244150644737/img/RVGWNuGLAB6CRVEg?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1828,7 +1828,7 @@
       "id": "lODzoQD2adc",
       "url": "https://www.youtube.com/watch?v=lODzoQD2adc",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=lODzoQD2adc",
       "alternatives": [],
       "latest_check": {
@@ -1851,7 +1851,7 @@
         },
         "published_at": "2026-11-10T09:34:29-08:00",
         "url": "https://www.youtube.com/watch?v=lODzoQD2adc",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=lODzoQD2adc",
         "playback_confirmed": false
@@ -1859,7 +1859,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/lODzoQD2adc/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -1868,21 +1868,21 @@
       "id": "spider-man-boardroom",
       "url": "https://www.reddit.com/r/raimimemes/comments/1xuel3l/using_his_own_powers_against_him/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.reddit.com/r/raimimemes/comments/1xuel3l/using_his_own_powers_against_him/",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/raimimemes/comments/1xuel3l/using_his_own_powers_against_him/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://external-preview.redd.it/using-his-own-powers-against-him-v0-bzRzZDNlczAyNzFpMQtPV-vaKJxhRS03aRgzwohY4k4_UQODHOMn5q-8e2Gg.png?auto=webp&crop=smart&format=pjpg&s=23a80429bb7fadf2a422433038054068403dfb7f&width=640",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     },
@@ -1890,7 +1890,7 @@
       "id": "coldplay-kiss-cam",
       "url": "https://x.com/dedene/status/2119566915022512362",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -1907,7 +1907,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/dedene/status/2119566915022512362",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/dedene/status/2119566915022512362",
         "playback_confirmed": false
@@ -1915,7 +1915,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119566885465296896/img/jSIr0iNJ_io-q1qj?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1924,7 +1924,7 @@
       "id": "youre-an-asset",
       "url": "https://x.com/Dogetothemoon/status/2119589714575671783",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -1941,7 +1941,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/Dogetothemoon/status/2119589714575671783",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/Dogetothemoon/status/2119589714575671783",
         "playback_confirmed": false
@@ -1949,7 +1949,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119589508245278720/img/G_udp9cvEi3Ft44k?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1958,7 +1958,7 @@
       "id": "usher-confessions",
       "url": "https://x.com/thomasunise/status/2119605573234970966",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -1975,7 +1975,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/thomasunise/status/2119605573234970966",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/thomasunise/status/2119605573234970966",
         "playback_confirmed": false
@@ -1983,7 +1983,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119605332708081664/img/eQGolGojZHnzp92g?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -1992,14 +1992,14 @@
       "id": "why-deceive-you",
       "url": "https://x.com/AlexesNakamoto/status/2119711455284990402",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [
         {
           "url": "https://www.youtube.com/watch?v=QXcgKAe-5ec",
           "platform": "YouTube",
           "creator": "The Mythical Engineer",
-          "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched."
+          "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched."
         }
       ],
       "latest_check": {
@@ -2016,7 +2016,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/AlexesNakamoto/status/2119711455284990402",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/AlexesNakamoto/status/2119711455284990402",
         "playback_confirmed": false
@@ -2042,7 +2042,7 @@
           },
           "published_at": "2026-11-09T19:08:38-08:00",
           "url": "https://www.youtube.com/watch?v=QXcgKAe-5ec",
-          "checked_on": "2026-12-08",
+          "checked_on": "2026-12-09",
           "http_status": 200,
           "resolved_url": "https://www.youtube.com/watch?v=QXcgKAe-5ec",
           "playback_confirmed": false
@@ -2050,7 +2050,7 @@
       ],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119710756069392384/img/ClOQII5Hpho6IxpH?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2059,7 +2059,7 @@
       "id": "kiss-cam-take-two",
       "url": "https://x.com/TrendingTrol/status/2119740720743584102",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -2076,7 +2076,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/TrendingTrol/status/2119740720743584102",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/TrendingTrol/status/2119740720743584102",
         "playback_confirmed": false
@@ -2084,7 +2084,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119740681837010944/img/oISbia3Z95BztrgR?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2093,7 +2093,7 @@
       "id": "just-want-to-be-seen",
       "url": "https://x.com/AutismCapital/status/2120217246731792692",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.ndtvprofit.com/trending/from-huang-s-honeypot-to-a-spy-decision-tree-internet-can-t-stop-making-memes-on-the-jensen-huang-controversy-12314221",
       "alternatives": [],
       "latest_check": {
@@ -2110,7 +2110,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/AutismCapital/status/2120217246731792692",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/AutismCapital/status/2120217246731792692",
         "playback_confirmed": false
@@ -2118,7 +2118,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120025164284891136/img/5AJ8B4EI5jdZ_0_o?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2127,7 +2127,7 @@
       "id": "honeypot-reply",
       "url": "https://x.com/shanedk/status/2120267996983898403",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.ndtvprofit.com/trending/from-huang-s-honeypot-to-a-spy-decision-tree-internet-can-t-stop-making-memes-on-the-jensen-huang-controversy-12314221",
       "alternatives": [],
       "latest_check": {
@@ -2137,14 +2137,14 @@
           "type": "rich"
         },
         "page_metadata": {
-          "og:title": "Shane Killian (@shanedk) on X",
-          "og:description": "@AutismCapital",
+          "og:title": "X on X",
+          "og:description": "X on X",
           "og:url": "https://x.com/shanedk/status/2120267996983898403",
-          "article:published_time": "2026-11-10T21:30:57.000Z",
+          "article:published_time": "2026-11-10T21:30:57.812Z",
           "og:type": "article"
         },
         "url": "https://x.com/shanedk/status/2120267996983898403",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/shanedk/status/2120267996983898403",
         "playback_confirmed": false
@@ -2152,7 +2152,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/media/HWyz2_2WwAAJnXW?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2161,7 +2161,7 @@
       "id": "bollywood-don",
       "url": "https://x.com/DesiMemesTweets/status/2120106096467886123",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.ndtvprofit.com/trending/from-huang-s-honeypot-to-a-spy-decision-tree-internet-can-t-stop-making-memes-on-the-jensen-huang-controversy-12314221",
       "alternatives": [],
       "latest_check": {
@@ -2178,7 +2178,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/DesiMemesTweets/status/2120106096467886123",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/DesiMemesTweets/status/2120106096467886123",
         "playback_confirmed": false
@@ -2186,7 +2186,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120105883263012864/img/zbm2etpcOAOODW9n?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2195,7 +2195,7 @@
       "id": "divorce-lawyers",
       "url": "https://x.com/alifarhat79/status/2119814306963284126",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -2212,7 +2212,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/alifarhat79/status/2119814306963284126",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/alifarhat79/status/2119814306963284126",
         "playback_confirmed": false
@@ -2220,7 +2220,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119814291591208960/img/H4TJyquFkxI0SCPa?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2229,7 +2229,7 @@
       "id": "boat-ride",
       "url": "https://x.com/InvestingAddict/status/2119538756915274217",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://jumponthetrend.app/trends/jensen-huang-memes-ai-trend/",
       "alternatives": [],
       "latest_check": {
@@ -2246,7 +2246,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/InvestingAddict/status/2119538756915274217",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/InvestingAddict/status/2119538756915274217",
         "playback_confirmed": false
@@ -2254,7 +2254,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119538712313024512/img/m8ORoFgJTYieSJVy?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2263,21 +2263,21 @@
       "id": "not-leaving",
       "url": "https://www.reddit.com/r/wallstreetbets/comments/1xu4dus/he_is_not_leaving/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.reddit.com/r/wallstreetbets/comments/1xu4dus/he_is_not_leaving/",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/wallstreetbets/comments/1xu4dus/he_is_not_leaving/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://external-preview.redd.it/he-is-not-leaving-v0-djZyMWs4Mnk4NDFpMfg57LWSOwvbCw-yDewkkqjG8wDGjChneLJQQUl3FmWR.jpeg?auto=webp&crop=smart&format=pjpg&s=63f5d1e4166803ef0a133c530098654054791069&width=640",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     },
@@ -2285,21 +2285,21 @@
       "id": "wasnt-me",
       "url": "https://www.reddit.com/r/wallstreetbets/comments/1xtzw2g/it_wasnt_me_ft_jensen/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.reddit.com/r/wallstreetbets/comments/1xtzw2g/it_wasnt_me_ft_jensen/",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/wallstreetbets/comments/1xtzw2g/it_wasnt_me_ft_jensen/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://external-preview.redd.it/it-wasnt-me-ft-jensen-v0-eXE1aDE3bjA1MzFpMY-VF3Zbf287oMv79TaiE4g-inRa0RXDmhlz_W08dORf.png?auto=webp&crop=smart&format=pjpg&s=ada90bb810043b9678d7fbfc3b104816199589ed&width=640",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     },
@@ -2307,21 +2307,21 @@
       "id": "office-arrival",
       "url": "https://www.reddit.com/r/MemeVideos/comments/1xubora/jensen_huang_entering_nvidia_office/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.reddit.com/r/MemeVideos/comments/1xubora/jensen_huang_entering_nvidia_office/",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/MemeVideos/comments/1xubora/jensen_huang_entering_nvidia_office/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://external-preview.redd.it/jensen-huang-entering-nvidia-office-v0-Y3MzMmE3a2NmNjFpMbKbJRAijnqoer095i1VTUB3N8Lu9CZTRj73Gq7XXOt8.jpeg?auto=webp&format=pjpg&s=bc426cc5a511c17c283d306b9965fcdd99456564",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     },
@@ -2329,7 +2329,7 @@
       "id": "702K2UjOM9E",
       "url": "https://www.youtube.com/watch?v=702K2UjOM9E",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://capetimes.co.za/technology/2026-11-10-nvidia-ceo-jensen-huang-roasted-online-over-spy-sex-scandal-in-parody-two-huangs-dont-make-a-right/",
       "alternatives": [],
       "latest_check": {
@@ -2352,7 +2352,7 @@
         },
         "published_at": "2026-11-09T10:27:17-08:00",
         "url": "https://www.youtube.com/watch?v=702K2UjOM9E",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=702K2UjOM9E",
         "playback_confirmed": false
@@ -2360,7 +2360,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/702K2UjOM9E/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -2369,7 +2369,7 @@
       "id": "HA0ulwcacFI",
       "url": "https://www.youtube.com/watch?v=HA0ulwcacFI",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.youtube.com/watch?v=HA0ulwcacFI",
       "alternatives": [],
       "latest_check": {
@@ -2392,7 +2392,7 @@
         },
         "published_at": "2026-11-10T18:59:23-08:00",
         "url": "https://www.youtube.com/watch?v=HA0ulwcacFI",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://www.youtube.com/watch?v=HA0ulwcacFI",
         "playback_confirmed": false
@@ -2400,7 +2400,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/HA0ulwcacFI/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -2409,20 +2409,20 @@
       "id": "matrix-trump-jensen",
       "url": "https://www.reddit.com/r/wallstreetbets/comments/1xu1ang/absolute_cinematic_reality_we_live_right_now/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.reddit.com/r/StableDiffusion/comments/1xujcy2/jensen_caught_in_the_matrix/",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/wallstreetbets/comments/1xu1ang/absolute_cinematic_reality_we_live_right_now/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "status": "No thumbnail supplied; site shows title fallback."
       }
     },
@@ -2430,7 +2430,7 @@
       "id": "yt-Ij0pS33FCL4",
       "url": "https://www.youtube.com/watch?v=Ij0pS33FCL4",
       "platform": "YouTube",
-      "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
+      "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched.",
       "source": "https://www.globalnerdy.com/2026/11/10/because-someone-asked-a-jensen-huang-picdump/",
       "alternatives": [],
       "latest_check": {
@@ -2453,15 +2453,15 @@
         },
         "published_at": "2026-11-09T16:16:30-08:00",
         "url": "https://www.youtube.com/watch?v=Ij0pS33FCL4",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
-        "resolved_url": "https://www.youtube.com/shorts/Ij0pS33FCL4",
+        "resolved_url": "https://www.youtube.com/watch?v=Ij0pS33FCL4",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://i.ytimg.com/vi/Ij0pS33FCL4/hqdefault.jpg",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/jpeg"
       }
@@ -2470,7 +2470,7 @@
       "id": "x-2119685908094148859",
       "url": "https://x.com/kalshitkalshi/status/2119685908094148859",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.moneycontrol.com/news/trends/hum-chip-de-chuke-sanam-bollywood-memes-take-over-x-amid-jensen-huang-s-alleged-affair-14077118.html",
       "alternatives": [],
       "latest_check": {
@@ -2487,7 +2487,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/kalshitkalshi/status/2119685908094148859",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/kalshitkalshi/status/2119685908094148859",
         "playback_confirmed": false
@@ -2495,7 +2495,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119685843254468608/img/7dtWw5jE3ooYerGB?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2504,7 +2504,7 @@
       "id": "x-2119812985166434588",
       "url": "https://x.com/Memeswalimulagi/status/2119812985166434588",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required. Film identification follows the linked roundup, not frame-by-frame review.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required. Film identification follows the linked roundup, not frame-by-frame review.",
       "source": "https://www.moneycontrol.com/news/trends/hum-chip-de-chuke-sanam-bollywood-memes-take-over-x-amid-jensen-huang-s-alleged-affair-14077118.html",
       "alternatives": [],
       "latest_check": {
@@ -2521,7 +2521,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/Memeswalimulagi/status/2119812985166434588",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/Memeswalimulagi/status/2119812985166434588",
         "playback_confirmed": false
@@ -2529,7 +2529,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119812963238612992/img/mIngHYU2LTAsGj34?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2538,7 +2538,7 @@
       "id": "x-2120150482627047540",
       "url": "https://x.com/HasnaZaruriHai/status/2120150482627047540",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.moneycontrol.com/news/trends/hum-chip-de-chuke-sanam-bollywood-memes-take-over-x-amid-jensen-huang-s-alleged-affair-14077118.html",
       "alternatives": [],
       "latest_check": {
@@ -2555,7 +2555,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/HasnaZaruriHai/status/2120150482627047540",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/HasnaZaruriHai/status/2120150482627047540",
         "playback_confirmed": false
@@ -2563,7 +2563,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120014676243447808/img/VM2Nwfc6zHm5hUdN?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2572,7 +2572,7 @@
       "id": "x-2120091554987868389",
       "url": "https://x.com/rahulnanda86/status/2120091554987868389",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.indiatimes.com/trending/did-salman-khans-ek-tha-tiger-predict-jensen-huangs-controversy-indians-react-to-nvidia-ceos-alleged-affair-with-chinese-spy-alice-huang/articleshow/135714433.html",
       "alternatives": [],
       "latest_check": {
@@ -2589,7 +2589,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/rahulnanda86/status/2120091554987868389",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/rahulnanda86/status/2120091554987868389",
         "playback_confirmed": false
@@ -2597,7 +2597,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120091450117623808/img/5W9DAvJazkHBNIgI?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2606,7 +2606,7 @@
       "id": "x-2120139616221311040",
       "url": "https://x.com/rahulnanda86/status/2120139616221311040",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.indiatimes.com/trending/did-salman-khans-ek-tha-tiger-predict-jensen-huangs-controversy-indians-react-to-nvidia-ceos-alleged-affair-with-chinese-spy-alice-huang/articleshow/135714433.html",
       "alternatives": [],
       "latest_check": {
@@ -2623,7 +2623,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/rahulnanda86/status/2120139616221311040",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/rahulnanda86/status/2120139616221311040",
         "playback_confirmed": false
@@ -2631,7 +2631,7 @@
       "alternate_checks": [],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2120139508259917824/img/oBt19N1WzErVAF8t?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2640,14 +2640,14 @@
       "id": "x-2119699166255595565",
       "url": "https://x.com/JamesAI/status/2119699166255595565",
       "platform": "X",
-      "verification": "Checked December 8, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
+      "verification": "Checked December 9, 2026: post identity, date and official oEmbed metadata available. Full playback not independently watched; X access may be required.",
       "source": "https://www.malaymail.com/news/life/2026/11/10/ai-bites-back-nvidia-boss-jensen-huangs-affair-scandal-sparks-memes-from-coldplay-kiss-cam-to-ushers-confessions/242706",
       "alternatives": [
         {
           "url": "https://www.youtube.com/watch?v=0pZIyFSBSLA",
           "platform": "YouTube",
           "creator": "Futurix",
-          "verification": "Checked December 8, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched."
+          "verification": "Checked December 9, 2026: official watch page and oEmbed identify the upload; player metadata reports OK and embeddable. Full playback not independently watched."
         }
       ],
       "latest_check": {
@@ -2664,7 +2664,7 @@
           "og:type": "article"
         },
         "url": "https://x.com/JamesAI/status/2119699166255595565",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "resolved_url": "https://x.com/JamesAI/status/2119699166255595565",
         "playback_confirmed": false
@@ -2690,15 +2690,15 @@
           },
           "published_at": "2026-11-09T11:06:51-08:00",
           "url": "https://www.youtube.com/watch?v=0pZIyFSBSLA",
-          "checked_on": "2026-12-08",
+          "checked_on": "2026-12-09",
           "http_status": 200,
-          "resolved_url": "https://www.youtube.com/watch?v=0pZIyFSBSLA",
+          "resolved_url": "https://www.youtube.com/shorts/0pZIyFSBSLA",
           "playback_confirmed": false
         }
       ],
       "thumbnail_check": {
         "url": "https://pbs.twimg.com/amplify_video_thumb/2119699077541847040/img/IXp0yrO6S4q14cUc?format=webp&name=large",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "http_status": 200,
         "content_type": "image/webp"
       }
@@ -2707,81 +2707,77 @@
       "id": "reddit-1xufjjj",
       "url": "https://www.reddit.com/r/GottaGoStarbucks/comments/1xufjjj/jensen_huang_ver_of_the_famous_korean_kimchi_slap/",
       "platform": "Reddit",
-      "verification": "Direct recheck December 8, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
+      "verification": "Direct recheck December 9, 2026 returned HTTP 403. Matching public indexed posts were last reviewed November 15 (search crawl November 12–13); current live availability and playback remain unconfirmed. Blocking is not evidence of removal. Original creator not confirmed.",
       "source": "https://www.asiae.co.kr/en/article/2026111214050124983",
       "alternatives": [],
       "latest_check": {
         "page_metadata": {},
         "public_index_recheck": "Matching public post, uploader and media preview retrieved November 15; search crawl November 12–13, not a fresh direct availability check.",
         "url": "https://www.reddit.com/r/GottaGoStarbucks/comments/1xufjjj/jensen_huang_ver_of_the_famous_korean_kimchi_slap/",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "error": "HTTP Error 403: Blocked",
         "playback_confirmed": false
       },
       "alternate_checks": [],
       "thumbnail_check": {
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "status": "No thumbnail supplied; site shows title fallback."
       }
     }
   ],
   "refresh_summary": {
-    "date": "2026-12-08",
-    "previous_successful_collection_date": "2026-12-07",
-    "added_ids": [
-      "dailyshow-evasive-testimony",
-      "seth-meyers-hearing",
-      "vagueposting-boy-band"
-    ],
+    "date": "2026-12-09",
+    "previous_successful_collection_date": "2026-12-08",
+    "added_ids": [],
     "added_alternatives": 0,
     "removed_ids": [],
     "corrected_ids": [],
     "confirmed_broken_existing_links": 0,
-    "existing_urls_rechecked": 68,
-    "successful_existing_metadata_responses": 62,
+    "existing_urls_rechecked": 71,
+    "successful_existing_metadata_responses": 65,
     "blocked_existing_urls": 6,
-    "new_urls_verified": 3,
     "thumbnail_responses": {
       "final_collection_checked": 65,
       "successful": 61,
       "blocked": 4
     },
     "verification_limits": [
-      "Two December 7 official comedy uploads added: The Daily Show (20:00:48 Pacific, 1646 seconds) and Late Night with Seth Meyers (18:00:08 Pacific, 752 seconds). Durations describe full uploads; Daily Show Jensen chapter starts at 7:37.",
-      "Yash Bhardwaj original boy-band AI parody published December 3 at 19:56:32 UTC; discovered today via December 8 coverage. Archive addition, not a new December 8 upload. Musk quote-post not counted separately. X duration/playback unconfirmed.",
-      "Full playback not independently watched; all three previews visually inspected. YouTube metadata reports OK/embeddable; X official oEmbed available.",
-      "Six Reddit sources and four previews remain blocked, not confirmed removed; indexed evidence keeps November 15 date. Bilibili/Instagram playback and embedding untested. December 6 Instagram thumbnail repair still works."
+      "No worthwhile verified distinct additions or alternates established; collection remains 67 entries and four grouped alternates.",
+      "Full playback not independently watched. YouTube metadata reports OK and embeddable; X official oEmbed available.",
+      "Six existing Reddit sources and four previews remain blocked, not confirmed removed. Indexed Reddit evidence retains November 15 date.",
+      "Bilibili and Instagram playback/embedding untested; Instagram thumbnail repaired December 6 still returns HTTP 200.",
+      "Previously deferred candidates remain unresolved; no fresh direct verification claimed for those older leads."
     ],
     "discovery_sources": [
       {
-        "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
-        "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        "url": "https://trari.com/en/story/latenightseth-63226/",
+        "note": "Current discovery result discusses the December 7 Seth Meyers hearing segment already included; not counted as a new upload."
       },
       {
-        "url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
-        "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        "url": "https://www.aol.com/articles/jon-stewart-roasts-jensen-huang-162919000.html",
+        "note": "December 8 coverage discusses the December 7 Daily Show monologue already included."
       },
       {
-        "url": "https://x.com/ybhrdwj/status/2128579157798117832",
-        "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        "url": "https://memestand.com/archive/2026-12-08.html",
+        "note": "Current report indexes earlier formats and posts; report date is not an original upload date."
       },
       {
-        "url": "https://www.indiatoday.in/trending-news/story/elon-musk-sam-altman-and-jensen-huang-feature-in-ai-generated-boy-band-parody-3056695-2026-12-08",
-        "note": "Discovery of boy-band AI parody; followed attribution to original creator instead of listing Musk quote-post."
+        "url": "https://www.youtube.com/watch?v=GmYoVLF6An0",
+        "note": "Search identifies actual Senate hearing soundbite; not mislabeled as a parody."
       },
       {
-        "url": "https://nitter.gq/ybhrdwj/status/2128579157798117832",
-        "note": "Indexed creator discussion describes face-model workflow and imperfect lip sync; primary X URL independently checked."
+        "url": "https://www.youtube.com/watch?v=thmY4Qy9bec",
+        "note": "Search identifies tech-news discussion with hearing recap. Distinct meme/parody characterization not established; not added."
       },
       {
-        "url": "https://monologuedaily.com/watch/Nrv88V8p9XQ",
-        "note": "Discovery of Daily Show upload; primary metadata governs publication date and chapter timing."
+        "url": "https://www.thedailybeast.com/cnbc-star-jim-cramer-throws-things-at-co-host-david-farber-in-wild-on-air-meltdown-over-nvidia-jensen-huang",
+        "note": "Reporting about a real CNBC broadcast, not evidence of a distinct creator meme; not added."
       }
     ],
     "research_notes": [
-      "English/Chinese/Korean searches covered Hollywood, Bollywood, Korean/Chinese-language and broader Asian culture, Trump/Downfall political satire, music, sports, tech/finance and internet classics across X, YouTube, Reddit and other public sources.",
-      "Other results mainly existing SNL/Daily Show excerpts, earlier formats, genuine hearing footage or news. No category filler, engagement counts or factual endorsement of meme allegations.",
-      "Preserved previous upload/discovery dates, historical audits, retirements/source changes, preview repairs, website design and branding."
+      "English/Chinese/Korean searches since the previous refresh covered Hollywood, Bollywood, Korean/Chinese-language and broader Asian culture, Trump/Downfall political satire, music, sports, tech/finance and internet classics across X, YouTube, Reddit and other public sources.",
+      "Results predominantly existing comedy coverage/excerpts, older recirculations and factual reporting. No category filler, engagement counts or factual endorsement of meme allegations.",
+      "All existing source/thumbnail statuses consistent with previous refresh. Preserved upload/discovery dates, retirement/source-change and preview-repair evidence, branding and site assets."
     ]
   },
   "refresh_history": [
@@ -3779,6 +3775,65 @@
         "English/Chinese/Korean searches since the previous refresh covered Hollywood, Bollywood, Korean/Chinese-language and broader Asian culture, Trump/Downfall political satire, music, sports, tech/finance and internet classics across X, YouTube, Reddit and other public sources.",
         "Results predominantly existing SNL/Daily Show coverage and excerpts, older recirculations, factual news or incompletely supported leads. No category filler, engagement counts or factual endorsement of meme allegations.",
         "All existing source/thumbnail statuses consistent with previous refresh. Preserved upload/discovery dates, retirement/source-change and preview-repair evidence, branding and site assets."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "previous_successful_collection_date": "2026-12-07",
+      "added_ids": [
+        "dailyshow-evasive-testimony",
+        "seth-meyers-hearing",
+        "vagueposting-boy-band"
+      ],
+      "added_alternatives": 0,
+      "removed_ids": [],
+      "corrected_ids": [],
+      "confirmed_broken_existing_links": 0,
+      "existing_urls_rechecked": 68,
+      "successful_existing_metadata_responses": 62,
+      "blocked_existing_urls": 6,
+      "new_urls_verified": 3,
+      "thumbnail_responses": {
+        "final_collection_checked": 65,
+        "successful": 61,
+        "blocked": 4
+      },
+      "verification_limits": [
+        "Two December 7 official comedy uploads added: The Daily Show (20:00:48 Pacific, 1646 seconds) and Late Night with Seth Meyers (18:00:08 Pacific, 752 seconds). Durations describe full uploads; Daily Show Jensen chapter starts at 7:37.",
+        "Yash Bhardwaj original boy-band AI parody published December 3 at 19:56:32 UTC; discovered today via December 8 coverage. Archive addition, not a new December 8 upload. Musk quote-post not counted separately. X duration/playback unconfirmed.",
+        "Full playback not independently watched; all three previews visually inspected. YouTube metadata reports OK/embeddable; X official oEmbed available.",
+        "Six Reddit sources and four previews remain blocked, not confirmed removed; indexed evidence keeps November 15 date. Bilibili/Instagram playback and embedding untested. December 6 Instagram thumbnail repair still works."
+      ],
+      "discovery_sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Nrv88V8p9XQ",
+          "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cOKPvTtW_cM",
+          "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        },
+        {
+          "url": "https://x.com/ybhrdwj/status/2128579157798117832",
+          "note": "Primary publisher/creator metadata, date, attribution and preview checked."
+        },
+        {
+          "url": "https://www.indiatoday.in/trending-news/story/elon-musk-sam-altman-and-jensen-huang-feature-in-ai-generated-boy-band-parody-3056695-2026-12-08",
+          "note": "Discovery of boy-band AI parody; followed attribution to original creator instead of listing Musk quote-post."
+        },
+        {
+          "url": "https://nitter.gq/ybhrdwj/status/2128579157798117832",
+          "note": "Indexed creator discussion describes face-model workflow and imperfect lip sync; primary X URL independently checked."
+        },
+        {
+          "url": "https://monologuedaily.com/watch/Nrv88V8p9XQ",
+          "note": "Discovery of Daily Show upload; primary metadata governs publication date and chapter timing."
+        }
+      ],
+      "research_notes": [
+        "English/Chinese/Korean searches covered Hollywood, Bollywood, Korean/Chinese-language and broader Asian culture, Trump/Downfall political satire, music, sports, tech/finance and internet classics across X, YouTube, Reddit and other public sources.",
+        "Other results mainly existing SNL/Daily Show excerpts, earlier formats, genuine hearing footage or news. No category filler, engagement counts or factual endorsement of meme allegations.",
+        "Preserved previous upload/discovery dates, historical audits, retirements/source changes, preview repairs, website design and branding."
       ]
     }
   ],
